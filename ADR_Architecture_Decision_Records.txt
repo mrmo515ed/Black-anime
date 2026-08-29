@@ -1,0 +1,35 @@
+ARCHITECTURE DECISION RECORDS - Anime Black
+Revision 1.0
+
+ADR-001: Kotlin + Jetpack Compose
+Context: Android is the primary client. Decision: Kotlin + Jetpack Compose + Material 3. Consequence: UI is declarative, testable, themeable, and suitable for modularization.
+
+ADR-002: Clean Architecture + MVVM/UDF
+Decision: Presentation -> Domain -> Data. Consequence: feature isolation and testability.
+
+ADR-003: Server Authority
+Decision: server is authoritative for permissions, economy, identity, moderation. Consequence: local cache never grants authority.
+
+ADR-004: Event-Driven Integration
+Decision: domain events connect subsystems asynchronously. Consequence: notifications, indexing, analytics, AI and projections can evolve independently.
+
+ADR-005: Modular Monolith First
+Decision: start modular and split services when scale/ownership justifies it. Consequence: lower early operational complexity.
+
+ADR-006: Ledger for Economy
+Decision: append-only transaction ledger + derived balances. Consequence: reconciliation, audit, fraud analysis.
+
+ADR-007: Feature Flags
+Decision: risky features roll out through flags and canary. Consequence: safer releases.
+
+ADR-008: Unified Design Tokens
+Decision: one token source across Compose and design docs. Consequence: visual consistency and faster theming.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

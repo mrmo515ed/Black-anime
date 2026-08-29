@@ -1,0 +1,239 @@
+ANIME BLACK ENGINEERING BIBLE
+VB6 - Admin & Governance Bible
+Revision 1.0
+
+النطاق: Roles، Permissions، Moderation، Reports، Appeals، Tickets، Verification، Trust & Safety، Governance
+مرجع الإدارة والحوكمة.
+
+الفصل 01: Governance Model
+الهدف: Platform governance، community governance، escalation
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 02: RBAC / ABAC
+الهدف: Roles، permissions، scopes، contextual policies
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 03: Admin Console
+الهدف: Dashboard، queues، case management، audit
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 04: Moderation
+الهدف: Content، accounts، communities، live، marketplace
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 05: Reports
+الهدف: Taxonomy، triage، evidence، routing، SLA
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 06: Appeals
+الهدف: Case creation، separation of duties، decisions
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 07: Tickets
+الهدف: Support routing، priorities، macros، internal notes
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 08: Verification
+الهدف: Identity، creator، organization، community verification
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 09: Trust & Safety
+الهدف: Risk signals، policy engine، enforcement ladder
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 10: Admin Security
+الهدف: 2FA، session controls، privileged actions
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 11: Community Governance
+الهدف: Owners، moderators، member rules، transparency
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+الفصل 12: Transparency & Audit
+الهدف: Immutable audit، exports، decision history
+
+المتطلبات الهندسية:
+- Domain model ومصدر الحقيقة.
+- UI/UX والشاشات والحالات الأساسية.
+- Permissions وPrivacy.
+- Database entities وindexes عند الحاجة.
+- API/Realtime contracts.
+- Offline/Sync وError handling.
+- Security وAbuse controls.
+- Performance وAccessibility.
+- Analytics وLogs وAudit.
+- Unit/Integration/UI/E2E tests.
+- Edge cases وFuture expansion.
+
+التكامل: يرتبط هذا الفصل بالوثائق Engineering Bible / UI/UX Design Bible / System Specifications Bible حسب نوع المسؤولية.
+
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.
+
+## Integration Checklist
+- Feature Registry entry
+- Dependency Matrix update
+- API/DB/Realtme contracts updated
+- Test coverage updated
+- Documentation versioned

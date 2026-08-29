@@ -1,0 +1,18 @@
+DESIGN TOKEN SPECIFICATION
+Color roles: background, surface, surfaceVariant, primary, secondary, accent, success, warning, error, info, premium.
+Spacing scale: xs/s/m/l/xl/xxl.
+Radius scale: sm/md/lg/xl/full.
+Typography: display/headline/title/body/label with Arabic + Latin fallbacks.
+Motion: instant/fast/normal/slow plus reduced-motion override.
+Elevation: surface/card/floating/dialog.
+States: enabled, pressed, focused, selected, disabled, loading, error, success.
+Themes: Dark, Light, AMOLED, Auto, Dynamic + store themes.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

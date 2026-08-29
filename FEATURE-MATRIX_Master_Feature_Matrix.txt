@@ -1,0 +1,17 @@
+MASTER FEATURE MATRIX
+Fields: Feature | Screen | API | DB | Permission | Realtime | Notification | Test | Owner
+
+Identity | Profile/Settings | /users | users/profiles | identity.read/write | profile.updated | security | identity suite | Identity
+Posts | Home/Profile | /posts | posts/media | content.write | post.created/updated | social | content suite | Social
+Messages | Chat | /messages | conversations/messages | message.send | message.created | message.new | messaging suite | Communication
+Marketplace | Market/Inventory | /market | items/orders/ledger | market.trade | order.status | transaction | economy suite | Economy
+Admin Reports | Admin | /reports | cases/actions | moderation | case.updated | admin | governance suite | Trust
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

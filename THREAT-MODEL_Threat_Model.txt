@@ -1,0 +1,14 @@
+THREAT MODEL
+Assets: credentials, sessions, private messages, media, wallet balances, admin actions, developer secrets.
+Threats: account takeover, token theft, spam, scraping, fraud, privilege escalation, malware uploads, API abuse.
+Controls: MFA/Passkeys, token rotation, least privilege, server-side authz, rate limits, WAF, signed URLs, malware scanning, audit logs, anomaly detection.
+High-risk operations require step-up verification.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

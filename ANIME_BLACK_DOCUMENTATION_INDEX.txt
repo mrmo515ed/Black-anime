@@ -1,0 +1,42 @@
+ANIME BLACK DOCUMENTATION PACK
+Version 1.0
+
+ORDER OF AUTHORITY
+1. Master Feature Registry
+2. Volume 1 Engineering Bible
+3. ADR / matrices / inventories
+4. Volumes 2-10 specialized implementation references
+
+VOLUMES
+01. Volume 1 - Engineering Bible [VB1] :: الرؤية، الأنظمة، المعمارية، الأمن، QA، خارطة الطريق، والـMaster Blueprint
+02. Volume 2 - UI/UX Design Bible [VB2] :: كل الشاشات، التخطيطات، المكونات، الحالات، التنقل، الـBottom Sheets، الـDialogs، الحركات، Design Tokens
+03. Volume 3 - System Specifications Bible [VB3] :: مواصفات كل نظام من الواجهات وحتى التكاملات والـRealtime والـEdge Cases
+04. Volume 4 - Database Bible [VB4] :: Schema، ERD، العلاقات، Indexes، Constraints، Migrations، Lifecycle، Caching، Backup/Restore
+05. Volume 5 - API / SDK / Bots Bible [VB5] :: API Contracts، Auth/OAuth، WebSocket، Webhooks، SDKs، Bots، Plugins، Sandbox، Developer Portal
+06. Volume 6 - Admin & Governance Bible [VB6] :: Roles، Permissions، Moderation، Reports، Appeals، Tickets، Verification، Trust & Safety، Governance
+07. Volume 7 - Security & Privacy Bible [VB7] :: Threat Model، Account/Session Security، Encryption، Secrets، Abuse/Fraud، Privacy، Export/Delete، Recovery
+08. Volume 8 - UX & Motion Bible [VB8] :: Motion Tokens، Gestures، Haptics، Sound، Accessibility، Reduced Motion، Offline/Error Patterns
+09. Volume 9 - QA / DevOps / Operations Bible [VB9] :: CI/CD، Environments، Testing Matrix، Load، Monitoring، Logging، SRE، Incident Response، DR، Release/Rollback
+10. Volume 10 - Kotlin Implementation Bible [VB10] :: هيكل Kotlin/Compose، Modules، Packages، Naming، ViewModels، UseCases، Repositories، DTOs، Mappers، Navigation، Testing
+
+SUPPORTING DOCUMENTS
+- ADR - Architecture Decision Records :: قرارات البنية، البدائل، الأسباب، الآثار، وخطط الترحيل
+- FEATURE-MATRIX - Master Feature Matrix :: كل ميزة ← شاشة ← API ← DB ← Permission ← Realtime ← Notification ← Test
+- DEPENDENCY-MATRIX - Dependency Matrix :: علاقات الاعتماد بين الأنظمة والوحدات والوثائق
+- SCREEN-INVENTORY - Screen Inventory :: كل الشاشات، الصفحات الفرعية، Bottom Sheets، Dialogs، Deep Links
+- NAV-MAP - Navigation Map :: خريطة التنقل وDeep Links وBack Stack وState Restoration
+- ERD-PACK - Database ERD Pack :: مخططات الكيانات والعلاقات التشغيلية والاقتصادية والاجتماعية
+- REALTIME-CATALOG - Realtime Event Catalog :: كل حدث لحظي: source، payload، permissions، version، consumers
+- DESIGN-TOKENS - Design Token Specification :: الألوان، typography، spacing، radius، elevation، motion، states
+- THREAT-MODEL - Threat Model :: الأصول، التهديدات، أسطح الهجوم، الضوابط، والاستجابة
+- RELEASE-CHECKLIST - Release Readiness Checklist :: شروط الجاهزية للإطلاق والـGo/No-Go
+- MASTER-FEATURE-REGISTRY - Master Feature Registry :: السجل الرسمي الذي يمنع نسيان أي ميزة معتمدة
+- GLOSSARY - Canonical Glossary :: قاموس المصطلحات الرسمية لمنع اختلاف التسميات بين الوثائق
+
+CROSS-DOCUMENT RULES
+1. No deletion of approved features.
+2. Changes are additive/corrective.
+3. Kotlin + Compose is the Android implementation baseline.
+4. Server-side authorization is mandatory.
+5. Each feature must update Feature Matrix, Dependency Matrix, Registry, tests and relevant contracts.
+6. Volume 1 is the constitutional product/architecture reference; specialized volumes own implementation detail for their domain.

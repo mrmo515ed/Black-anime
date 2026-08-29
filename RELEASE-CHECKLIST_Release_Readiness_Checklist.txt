@@ -1,0 +1,22 @@
+RELEASE READINESS CHECKLIST
+- [ ] All feature flags configured.
+- [ ] DB migrations rehearsed and rollback plan ready.
+- [ ] API contracts tested.
+- [ ] Realtime event compatibility tested.
+- [ ] Crash-free and ANR budgets within thresholds.
+- [ ] Security scan clear.
+- [ ] Accessibility and RTL/LTR tested.
+- [ ] Offline/error states tested.
+- [ ] Analytics and audit events verified.
+- [ ] Support runbooks updated.
+- [ ] Canary cohort selected.
+- [ ] Go/No-Go owner signs off.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

@@ -1,0 +1,20 @@
+SCREEN INVENTORY - MASTER
+Authentication: Welcome, Sign Up, Login, Verify Email, Verify Phone, Recovery, 2FA, Sessions.
+Home: Home, Feed Settings, Layout Editor, Widget Picker, Widget Settings.
+Discover: Search, Results, Trending, Anime, Manga, People, Communities, Marketplace.
+Profile: Profile, Edit, Digital Identity, Passport, Achievements, Stats, Inventory.
+Messaging: Inbox, Chat, Media Viewer, Search in Chat, Pinned, Scheduled, Call, Call Settings.
+Communities: Group Home, Members, Roles, Rules, Wiki, Events, Voice Room, Analytics.
+Anime Universe: Anime, Manga, Character, Studio, Voice Actor, Season, Episode, Wiki.
+Economy: Marketplace, Item Detail, Checkout, Orders, Trade, Auction, Inventory, Theme Store.
+Admin: Dashboard, Reports, Cases, Appeals, Tickets, Verification, Users, Content, Economy, Audit.
+Settings: Account, Privacy, Security, Notifications, Accessibility, Data, Storage, Labs.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

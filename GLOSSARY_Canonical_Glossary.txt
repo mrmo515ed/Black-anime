@@ -1,0 +1,19 @@
+CANONICAL GLOSSARY
+Anime Universe = canonical anime/manga knowledge graph.
+Space = large themed umbrella community.
+Guild = progression-oriented community with ranks/store/tasks.
+Black Coin = internal economic unit.
+Stars = creator/support/reward unit as defined by economy policy.
+Universal Content Engine = shared content creation/publication engine.
+More Hub = secondary navigation hub.
+Passport = shareable verified digital identity representation.
+Master Feature Registry = authoritative feature inventory.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

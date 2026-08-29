@@ -1,0 +1,18 @@
+DATABASE ERD PACK - CONCEPTUAL
+User 1:N Profiles / Sessions / Devices / Content / Memberships / WalletEvents
+Post 1:N Comments / Reactions / Shares / Saves / Reports
+Conversation 1:N Messages / Participants / Pins / Drafts
+Community 1:N Members / Roles / Content / Events / Channels
+MarketplaceItem 1:N Listings / Orders / Offers / Trades
+Wallet 1:N LedgerEntries
+Anime 1:N Episodes / Characters / Seasons / Relations
+Case 1:N Actions / Evidence / Appeals / AuditEvents
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.

@@ -1,0 +1,15 @@
+NAVIGATION MAP
+Root: Splash -> Auth OR Home
+Home -> Discover / Create / Chat / Profile
+Any entity -> Deep Link -> Permission Check -> Target Screen
+Back handling: Dialog -> Sheet -> Child Screen -> Parent Tab -> Root
+State restoration: selected tab + scroll position + pending command + draft.
+
+### Engineering Contract
+- لا حذف لميزة معتمدة؛ أي تعديل يكون additive أو corrective.
+- كل ميزة تربط UI/UX + API + DB + Permissions + Realtime + Notifications + Analytics + Tests.
+- Server authoritative للبيانات الحساسة.
+- Offline cache ليس مصدر الحقيقة النهائي.
+- Kotlin/Compose هو خط Android المرجعي.
+- كل عملية حساسة قابلة للتدقيق ومحمية Server-side.
+- كل حالة UI تحدد Loading / Empty / Error / Offline / Success حيث ينطبق.
